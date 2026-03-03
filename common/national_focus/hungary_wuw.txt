@@ -20951,7 +20951,7 @@ focus_tree = {
 			}
 		}
 	}
-
+#ЗДЕСЬ НАЧИНАЙ
 	focus = {
 		id = HUN_Samson_king
 		icon = GFX_focus_king
@@ -20978,6 +20978,7 @@ focus_tree = {
 		
 		}
 	}
+#это не трогай
 	focus = {
 		id = HUN_Samson_fight_YUG
 		icon = GFX_focus_fignt_Yug
@@ -21008,6 +21009,7 @@ focus_tree = {
  			}
 		}
 	}
+#ЭТО ТЕБЕ
 	focus = {
 		id = HUN_Samson_peace_YUG
 		icon = GFX_focus_peace_YUG
@@ -21657,6 +21659,7 @@ focus_tree = {
 
 		completion_reward = { }
 	}
+#ТВОЁ ПОКА НЕ НАПИШУ СТОП
 		focus = {
 		id = HUN_Samson_aliance
 		icon = GFX_focus_aliance
@@ -22031,6 +22034,7 @@ focus_tree = {
 
 		completion_reward = { }
 	}
+#ЭТОТ Я СДУЛАЮ, А ДАЛЬШЕ ТОЖЕ ТВОЁ
 	focus = {
 		id = HUN_Samson_final_final
 		icon = GFX_focus_usa_focus_on_europe
@@ -22110,3 +22114,4 @@ focus_tree = {
 		completion_reward = { }
 	}
 }
+
