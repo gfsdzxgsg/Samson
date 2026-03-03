@@ -1,0 +1,7 @@
+spriteTypes = {	
+    				
+	spriteType = {
+		name = "GFX_portrait_HUN_Samson"
+		texturefile = "gfx/leaders/HUN/Portrait_HUN_Samson.dds"
+	}
+}
